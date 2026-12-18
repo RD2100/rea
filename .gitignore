@@ -77,3 +77,34 @@ Thumbs.db
 website/_site/
 # Temporary translation output prepared before replacing the complete site.
 website/.i18n-*/
+
+# --- security hardening addendum 2026-12-18: ignore secrets / local files / build artifacts ---
+# [env]
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+!.env.dist
+!.env.*.example
+!.env.*.template
+!.env.*.sample
+!.env.*.dist
+# [key]
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+# [local]
+local.properties
+*.local
+*.local.*
+settings.local.json
+# [os]
+desktop.ini
